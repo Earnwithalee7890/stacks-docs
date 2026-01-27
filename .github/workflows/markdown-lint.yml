@@ -1,0 +1,29 @@
+name: 'Markdown Linting'
+
+on:
+  push:
+    branches: [ master ]
+  pull_request:
+    branches: [ master ]
+
+jobs:
+  markdownlint:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Markdown Linting
+        uses: DavidAnson/markdownlint-cli2-action@v16
+        continue-on-error: true
+        with:
+          globs: |
+            STYLE_GUIDE.md
+            docs/glossary.md
+            SUPPORT.md
+            README.md
+            docs/learn/README.md
+            docs/build/README.md
+            docs/tutorials/README.md
+            docs/operate/README.md
+            docs/reference/README.md
