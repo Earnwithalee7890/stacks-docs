@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this documentation, please cite it as below."
+authors:
+  - name: "The Stacks Documentation Contributors"
+title: "The Official Stacks Documentation"
+url: "https://github.com/stacks-network/docs"
+abstract: "Comprehensive resource for understanding and building on Stacks, a Bitcoin Layer 2."
+keywords:
+  - stacks
+  - bitcoin
+  - smart-contracts
+  - clarity
+  - layer-2
