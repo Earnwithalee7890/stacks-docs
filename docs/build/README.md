@@ -22,9 +22,14 @@ Stacks ranks #5 among all crypto ecosystems for new developers in 2025! \[source
 
 ### Hello, Builders 👋
 
-Stacks is a fast, low-cost, builder-friendly layer 2 network on Bitcoin. It’s built on Bitcoin, inheriting Bitcoin’s battle-tested security. By jumping into our docs, you’re joining the Stacks builder community that’s bringing a global onchain economy to Bitcoin.
+Welcome to the Stacks Developer Hub. Whether you are building DeFi protocols, NFT marketplaces, or Bitcoin-native applications, you'll find everything you need here.
 
-If you're here on this page, hopefully you've already gotten a good sense of _what_ Stacks' purpose is, if not, head to the [Learn](https://app.gitbook.com/o/hoh4mQXTl8NvI3cETroY/s/H74xqoobupBWwBsVMJhK/) section. Or if you're still on the edge of _why_ you should build with Stacks, head to [Why Build with Stacks](get-started/readme/why-build-with-stacks.md).
+Stacks is a Bitcoin Layer 2 that inherits Bitcoin's security while providing a powerful environment for smart contracts and decentralized apps.
+
+**Start your journey here:**
+- If you're new to Stacks, head to the [Learn](../learn/README.md) section to understand the fundamentals.
+- If you're ready to code, check out the [Developer Quickstart](get-started/developer-quickstart.md).
+- To understand why Stacks is the best place to build on Bitcoin, read [Why Build with Stacks](get-started/readme/why-build-with-stacks.md).
 
 ***
 
