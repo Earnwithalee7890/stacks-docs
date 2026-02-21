@@ -1,34 +1,27 @@
-[![License](https://img.shields.io/github/license/stacks-network/docs)](./LICENSE)
+# The Official Stacks Documentation
 
-# The Official Stacks Docs
+Welcome to the official documentation for [Stacks](https://stacks.co), a Bitcoin Layer 2 that enables fast, low-cost transactions and full-featured smart contracts secured by Bitcoin.
 
-The Stacks documentation serves as the comprehensive resource for understanding and building on Stacks, a Bitcoin Layer 2 that enables fast, low-cost transactions and full-featured smart contracts secured by Bitcoin. These docs guide three main audiences: developers looking to build apps and deploy smart contracts with tools like Clarity and Stacks.js; operators running nodes, miners, and signers to support network infrastructure; and learners seeking to understand how Stacks activates the Bitcoin economy through its unique technical architecture. With sections covering everything from beginner quickstarts to advanced technical references, the docs aim to empower the global builder community to create a Bitcoin-native onchain economy.
+##  Navigate the Docs
 
-## Contribute to the Stacks Docs
+Our documentation is organized by audience and goal:
 
-The Stacks docs are built using GitBook with a two-way sync with the [docs repository on GitHub](https://github.com/stacks-network/docs). 
+*   [**Learn**](docs/learn/README.md): Understand the core concepts of Stacks, PoX, and how it anchors to Bitcoin.
+*   [**Build**](docs/build/README.md): Developer guides, quickstarts, and integration examples.
+*   [**Operate**](docs/operate/README.md): Guides for running nodes, miners, and signers.
+*   [**Reference**](docs/reference/README.md): Technical details for Clarity, SDKs, and APIs.
+*   [**Tutorials**](docs/tutorials/README.md): Guided, step-by-step learning walkthroughs.
 
-Because of this two-way sync, you can contribute to the documentation in one of two ways:
+## Contributing
 
-1. You can fork the docs repo, add your change, and then create a PR to be merged into the main docs
-2. You can create an issue, and someone that works on the docs will take a look and implement it if it is a necessary change
+We welcome contributions from the community! Please see our [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on how to get started.
 
-All of the content files are markdown files. The structure and layout of the docs are based on Gitbook's Spaces. Each Space represents a top-level navigation section of the public docs website.
+All contributors are expected to adhere to our [Code of Conduct](CODE_OF_CONDUCT.md).
 
-Below are the current main Spaces that make up the docs:
+## Security
 
-- **Learn**: Technical explainers and concept breakdowns on different aspects of Stacks.
-- **Build**: Developer quickstarts, How-To guides, integration examples, Clarinet guides, Stacks.js guides, etc.
-- **Operate**: Setup and configuration guides on running Stacks nodes, miners, and signers.
-- **Reference**: Clarity language details, protocol specs, SDK & APIs definitions, and other tooling references.
-- **Tutorials**: End-to-end learning walkthroughs on building complete applications with Stacks. 
+If you discover a security vulnerability, please refer to our [SECURITY.md](SECURITY.md) for reporting instructions.
 
-Besides the actual content, each Space consists of:
+## License
 
-- `.gitbook`: Folder for assets such as images, pdfs, etc.
-- `README.md`: Acts as the landing page of the Space's section.
-- `SUMMARY.md`: Table of contents
-
-What kinds of changes are we looking for?
-
-If you see a typo, a missing guide or tutorial, an unclear explanation, or really anything else you think could improve the quality of the documentation, please feel free to open an issue or create a pull request.
+This project is licensed under the terms of the license found in the [LICENSE](LICENSE) file.
