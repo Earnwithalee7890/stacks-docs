@@ -1,0 +1,28 @@
+name: Documentation request
+description: Request new or updated documentation
+labels: ["documentation"]
+body:
+  - type: dropdown
+    id: doc-type
+    attributes:
+      label: Documentation Type
+      options:
+        - Guide
+        - Tutorial
+        - API Reference
+        - Conceptual
+        - Correction
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What documentation is missing or needs to be updated?
+    validations:
+      required: true
+  - type: textarea
+    id: draft-content
+    attributes:
+      label: Draft Content
+      description: If you have a draft or specific information to include, please add it here.
