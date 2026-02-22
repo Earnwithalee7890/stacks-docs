@@ -1,34 +1,42 @@
-[![License](https://img.shields.io/github/license/stacks-network/docs)](./LICENSE)
+# Official Stacks Documentation
 
-# The Official Stacks Docs
+[![License](https://img.shields.io/github/license/stacks-network/docs)]
+(./LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)]
+(http://makeapullrequest.com)
 
-The Stacks documentation serves as the comprehensive resource for understanding and building on Stacks, a Bitcoin Layer 2 that enables fast, low-cost transactions and full-featured smart contracts secured by Bitcoin. These docs guide three main audiences: developers looking to build apps and deploy smart contracts with tools like Clarity and Stacks.js; operators running nodes, miners, and signers to support network infrastructure; and learners seeking to understand how Stacks activates the Bitcoin economy through its unique technical architecture. With sections covering everything from beginner quickstarts to advanced technical references, the docs aim to empower the global builder community to create a Bitcoin-native onchain economy.
+Welcome to the official repository for the [Stacks Documentation]
+(https://docs.stacks.co). 
 
-## Contribute to the Stacks Docs
+Stacks is a Bitcoin Layer 2 that enables smart contracts and decentralized
+applications to inherit Bitcoin's security.
 
-The Stacks docs are built using GitBook with a two-way sync with the [docs repository on GitHub](https://github.com/stacks-network/docs). 
+## ðŸš€ Getting Started
 
-Because of this two-way sync, you can contribute to the documentation in one of two ways:
+If you are new to Stacks, we recommend starting with these resources:
 
-1. You can fork the docs repo, add your change, and then create a PR to be merged into the main docs
-2. You can create an issue, and someone that works on the docs will take a look and implement it if it is a necessary change
+- [**Developer Quickstart**](./docs/build/get-started/quickstart.md):
+  Your 0â†’1 guide for building a Clarity contract.
+- [**Clarity Crash Course**](./docs/build/get-started/clarity.md):
+  Learn the basics of the Clarity smart contract language.
+- [**Stacks 101**](./docs/learn/stacks-101/README.md): Understand core
+  concepts like PoX and Nakamoto.
 
-All of the content files are markdown files. The structure and layout of the docs are based on Gitbook's Spaces. Each Space represents a top-level navigation section of the public docs website.
+## ðŸ“‚ Repository Structure
 
-Below are the current main Spaces that make up the docs:
+The documentation is organized into key "Spaces":
 
-- **Learn**: Technical explainers and concept breakdowns on different aspects of Stacks.
-- **Build**: Developer quickstarts, How-To guides, integration examples, Clarinet guides, Stacks.js guides, etc.
-- **Operate**: Setup and configuration guides on running Stacks nodes, miners, and signers.
-- **Reference**: Clarity language details, protocol specs, SDK & APIs definitions, and other tooling references.
-- **Tutorials**: End-to-end learning walkthroughs on building complete applications with Stacks. 
+- **[Learn](./docs/learn)**: Technical explainers.
+- **[Build](./docs/build)**: Developer guides and How-tos.
+- **[Operate](./docs/operate)**: Guides for running nodes and miners.
+- **[Reference](./docs/reference)**: API definitions and keyword specs.
+- **[Tutorials](./docs/tutorials)**: Step-by-step learning walkthroughs.
 
-Besides the actual content, each Space consists of:
+## ðŸ¤ Contributing
 
-- `.gitbook`: Folder for assets such as images, pdfs, etc.
-- `README.md`: Acts as the landing page of the Space's section.
-- `SUMMARY.md`: Table of contents
+We welcome contributions of all kinds! Please check out our [Contributing
+Guidelines](./CONTRIBUTING.md) and [Code of Conduct](./CODE_OF_CONDUCT.md).
 
-What kinds of changes are we looking for?
+## ðŸ“„ License
 
-If you see a typo, a missing guide or tutorial, an unclear explanation, or really anything else you think could improve the quality of the documentation, please feel free to open an issue or create a pull request.
+This project is licensed under the Apache 2.0 License.
