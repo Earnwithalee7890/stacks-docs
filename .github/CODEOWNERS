@@ -1,0 +1,13 @@
+# CODEOWNERS for Stacks Docs
+
+# Global owners
+*       @stacks-network/docs-maintainers
+
+# Space-specific owners
+/docs/build/     @stacks-network/devrel-team
+/docs/learn/     @stacks-network/education-team
+/docs/operate/   @stacks-network/infra-team
+/docs/reference/ @stacks-network/core-eng-team
+
+# GitHub configuration
+/.github/workflow/ @stacks-network/docs-ops
